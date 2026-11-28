@@ -1,0 +1,74 @@
+{
+  "optimization_nge": 396,
+  "tuning_nge": 132,
+  "heatmap_nge": 120,
+  "synthetic_nge": 396,
+  "ablation_nge": 396,
+  "checkpoint_nge": 60,
+  "validation_seed": 0,
+  "split_seed": 0,
+  "epsilon": 0.25,
+  "epsilon_candidates": [
+    0.25,
+    0.3,
+    0.35,
+    0.2,
+    0.15
+  ],
+  "lambda": 0.01,
+  "gamma0": 1.0,
+  "heatmap_steps": [
+    0.01,
+    0.1,
+    1.0,
+    10.0,
+    100.0
+  ],
+  "scaling_sizes": [
+    2000,
+    5000,
+    10000,
+    20000
+  ],
+  "seed_counts": {
+    "beaver": {
+      "dro": 5,
+      "linear": 5,
+      "mlp": 3
+    },
+    "safeguard": {
+      "dro": 5,
+      "linear": 3,
+      "mlp": 3
+    }
+  },
+  "sc_candidates": [
+    0.5,
+    0.7,
+    1.0,
+    1.4,
+    1.9,
+    2.5,
+    3.3,
+    4.4,
+    5.8,
+    7.5,
+    10.0,
+    13.0,
+    14.0,
+    15.0,
+    16.0,
+    17.0,
+    24.0,
+    32.0,
+    48.0,
+    64.0
+  ],
+  "test_radii": [
+    0.0,
+    0.1,
+    0.2,
+    0.25,
+    0.35
+  ]
+}
